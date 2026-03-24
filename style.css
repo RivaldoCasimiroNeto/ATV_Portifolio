@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column;
+}
+
+/* ----- MENU DE NAVEGAÇÃO ----- */
+nav {
+    background-color: Chocolate;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ----- CONTEÚDO PRINCIPAL ----- */
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 10px;
+    flex: 1; /* Empurra o footer para baixo */
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: DarkBlue;
+}
+
+h2 {
+    font-size: 2rem;
+    margin: 2rem 0 1rem;
+    color: DarkBlue;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: darkblue;
+}
+
+.intro, .subtitulo {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+/* ----- SEÇÕES ----- */
+.apresentacao {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.sobre {
+    margin-top: 3rem;
+}
+
+.secao {
+    margin-bottom: 3rem;
+}
+
+.justificar {
+    text-align: justify;
+}
+
+/* ----- CARTA DE HABILIDADES ----- */
+.habilidades {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.card {
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid transparent;
+}
+
+.card:hover {
+    border-color: DarkBlue;
+    transform: translateY(-5px);
+}
+
+.card h4 {
+    color: DarkBlue;
+    margin-bottom: 0.5rem;
+}
+
+/* ----- FORMAÇÃO ----- */
+.item {
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 10px;
+    border-left: 4px 
+}
+
+.data {
+    background-color: rgba(210, 105, 30, 0.8);
+    color: white;
+    display: inline-block;
+    padding: 0.3rem 1rem;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.local {
+    color: dimgray;
+    font-style: italic;
+    margin-bottom: 0.5rem;
+}
+
+.item ul {
+    margin-left: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+/* ----- PROJETOS ----- */
+.box_projeto {
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 10px;
+    border-left: 4px 
+}
+
+/* ----- CONTATO ----- */
+.contato-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.info {
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+/* ----- FORMULÁRIO ----- */
+.formulario {
+    background-color: #f9f9f9;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.campo {
+    margin-bottom: 1.5rem;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: darkblue;
+}
+
+.botaoE {
+        display: block;
+        margin: 0.5rem 0;
+        border-radius: 5px;
+        padding: 6px;
+        background-color: rgba(210, 105, 30, 0.8);
+        border: none;
+        color: white;
+        cursor: pointer;
+    }
+
+.botaoE:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* MENSAGENS DE ERRO */
+.erro {
+    color: red;
+    font-size: 0.9rem;
+    display: none;
+    margin-top: 0.3rem;
+}
+
+.campo input.invalido,
+.campo textarea.invalido {
+    border-color: red;
+}
+
+.campo input.invalido + .erro,
+.campo textarea.invalido + .erro {
+    display: block;
+}
+
+.nota {
+    text-align: center;
+    color: #666;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+/* ----- MODAL ----- */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 200;
+}
+
+.modal-conteudo {
+    background-color: white;
+    max-width: 400px;
+    margin: 10% auto;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.modal-conteudo .botao {
+    margin: 1rem auto 0; 
+    display: inline-block; 
+}
+
+.modal-conteudo h2 {
+    color: darkblue;
+    margin-bottom: 1rem;
+}
+
+.botao {
+    display: flex;
+    margin: 0.5rem 0;
+    border-radius: 5px;
+    padding: 6px;
+    background-color: red;
+    border: none;
+    color: white;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* ----- RODAPÉ ----- */
+footer {
+    background-color: dimgrey;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
